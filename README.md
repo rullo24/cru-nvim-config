@@ -1,4 +1,5 @@
-# 💤 LazyVim
+# Neovim Configuration
+This repo will hold the nvim configuration that will be built over the years.
 
-A starter template for [LazyVim](https://github.com/LazyVim/LazyVim).
-Refer to the [documentation](https://lazyvim.github.io/installation) to get started.
+The current iteration holds basic extras + languages LSPs.
+
